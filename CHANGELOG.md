@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.6](https://github.com/matt-riley/elysia-crud-template/compare/elysia-crud-template-v0.2.5...elysia-crud-template-v0.2.6) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency elysia to v1.4.34 ([3fc110f](https://github.com/matt-riley/elysia-crud-template/commit/3fc110f2ae157ff8e73aa3bd159f1fdd8f91f189))
+
 ## [0.2.5](https://github.com/matt-riley/elysia-crud-template/compare/elysia-crud-template-v0.2.4...elysia-crud-template-v0.2.5) (2026-11-25)
 
 
